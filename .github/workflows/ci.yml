@@ -36,8 +36,8 @@ jobs:
           CMAKE_GENERATOR: "Unix Makefiles"
         run: |
           conda activate test
-          git clone https://github.com/phonopy/phonopy.git
-          cd phonopy
+          git clone https://github.com/phonopy/phonopy.git ../phonopy
+          cd ../phonopy
           pip install -e . -vvv
 
       - name: Install phono3py main branch
@@ -46,8 +46,8 @@ jobs:
           CMAKE_GENERATOR: "Unix Makefiles"
         run: |
           conda activate test
-          git clone https://github.com/phonopy/phono3py.git
-          cd phono3py
+          git clone https://github.com/phonopy/phono3py.git ../phono3py
+          cd ../phono3py
           pip install -e . -vvv
 
       - name: Install python dependencies
